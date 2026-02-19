@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance - Premium Dress Collection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="promo-banner">
+        🎉 FLASH SALE: Up to 50% OFF on Selected Items! Limited Time Only! 🎉
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="header-top">
+                <h1>✨ Elegance ✨</h1>
+                <div class="search-cart">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search dresses...">
+                        <button>🔍</button>
+                    </div>
+                    <div class="cart-icon">
+                        🛒 Cart
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+            <p class="tagline">Discover Your Perfect Dress - Where Style Meets Elegance</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <div class="nav-links">
+                <a href="#new">New Arrivals</a>
+                <a href="#casual">Casual</a>
+                <a href="#evening">Evening</a>
+                <a href="#formal">Formal</a>
+                <a href="#sale">Sale</a>
+            </div>
+            <div class="filter-section">
+                <select>
+                    <option>Sort By</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Most Popular</option>
+                    <option>Newest First</option>
+                </select>
+                <select>
+                    <option>All Sizes</option>
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <h2>New Spring Collection 2024</h2>
+            <p>Experience the latest trends in women's fashion. Elegance redefined.</p>
+            <button class="hero-btn">Shop Now</button>
+        </div>
+
+        <div class="features-section">
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Free Shipping</h3>
+                <p>On all orders over $100</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">↩️</div>
+                <h3>Easy Returns</h3>
+                <p>30-day money back guarantee</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Payment</h3>
+                <p>100% secure transactions</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>24/7 Support</h3>
+                <p>Dedicated customer service</p>
+            </div>
+        </div>
+
+        <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem; color: #333;">Featured Dresses</h2>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="new-badge">NEW</div>
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Summer Floral Dress</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="review-count">(124 reviews)</span>
+                    </div>
+                    <span class="stock-status in-stock">In Stock</span>
+                    <p class="product-description">Light and breezy floral print dress perfect for summer days. Features adjustable straps and a flattering A-line silhouette.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: S-XL</span>
+                        <span class="detail-badge">Cotton Blend</span>
+                        <span class="detail-badge">Machine Wash</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #ff6b6b;"></div>
+                        <div class="color-circle" style="background: #4ecdc4;"></div>
+                        <div class="color-circle" style="background: #ffe66d;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$49.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Summer Floral Dress', 49.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="sale-badge">30% OFF</div>
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Elegant Evening Gown</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="review-count">(89 reviews)</span>
+                    </div>
+                    <span class="stock-status in-stock">In Stock</span>
+                    <p class="product-description">Stunning floor-length gown with sequin detailing. Perfect for formal events and special occasions.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: XS-L</span>
+                        <span class="detail-badge">Polyester</span>
+                        <span class="detail-badge">Dry Clean Only</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #2c3e50;"></div>
+                        <div class="color-circle" style="background: #8e44ad;"></div>
+                        <div class="color-circle" style="background: #c0392b;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$129.99</span>
+                            <span class="original-price">$185.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Elegant Evening Gown', 129.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Casual Denim Dress</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐</span>
+                        <span class="review-count">(67 reviews)</span>
+                    </div>
+                    <span class="stock-status low-stock">Only 3 Left</span>
+                    <p class="product-description">Comfortable denim dress with button-down front and side pockets. Great for everyday wear and casual outings.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: S-XXL</span>
+                        <span class="detail-badge">100% Cotton</span>
+                        <span class="detail-badge">Machine Wash</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #34495e;"></div>
+                        <div class="color-circle" style="background: #5f9ea0;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$59.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Casual Denim Dress', 59.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="new-badge">NEW</div>
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Cocktail Party Dress</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="review-count">(156 reviews)</span>
+                    </div>
+                    <span class="stock-status in-stock">In Stock</span>
+                    <p class="product-description">Chic knee-length dress with elegant lace overlay. Features a fitted waist and flowy skirt for a feminine look.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: XS-XL</span>
+                        <span class="detail-badge">Lace & Satin</span>
+                        <span class="detail-badge">Hand Wash</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #e74c3c;"></div>
+                        <div class="color-circle" style="background: #2c3e50;"></div>
+                        <div class="color-circle" style="background: #ecf0f1;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$89.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Cocktail Party Dress', 89.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="sale-badge">20% OFF</div>
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Bohemian Maxi Dress</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="review-count">(203 reviews)</span>
+                    </div>
+                    <span class="stock-status in-stock">In Stock</span>
+                    <p class="product-description">Flowing maxi dress with intricate embroidery and tassel details. Perfect for beach vacations and music festivals.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: S-L</span>
+                        <span class="detail-badge">Rayon</span>
+                        <span class="detail-badge">Machine Wash</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #f39c12;"></div>
+                        <div class="color-circle" style="background: #16a085;"></div>
+                        <div class="color-circle" style="background: #d35400;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$69.99</span>
+                            <span class="original-price">$87.49</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Bohemian Maxi Dress', 69.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(this)">🤍</button>
+                <div class="product-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Professional Shift Dress</h3>
+                    <div class="rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="review-count">(98 reviews)</span>
+                    </div>
+                    <span class="stock-status in-stock">In Stock</span>
+                    <p class="product-description">Classic shift dress in solid colors. Perfect for office wear with comfortable stretch fabric and professional cut.</p>
+                    <div class="product-details">
+                        <span class="detail-badge">Size: XS-XXL</span>
+                        <span class="detail-badge">Stretch Blend</span>
+                        <span class="detail-badge">Machine Wash</span>
+                    </div>
+                    <div class="color-options">
+                        <div class="color-circle" style="background: #2c3e50;"></div>
+                        <div class="color-circle" style="background: #7f8c8d;"></div>
+                        <div class="color-circle" style="background: #34495e;"></div>
+                    </div>
+                    <div class="product-footer">
+                        <div class="price-section">
+                            <span class="price">$54.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(this, 'Professional Shift Dress', 54.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="newsletter">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive deals, style tips, and new arrivals straight to your inbox!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button>Subscribe Now</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Sale</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📌</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Elegance Dress Shop. All rights reserved.</p>
+            <p>Free shipping on orders over $100 | Easy returns within 30 days</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
